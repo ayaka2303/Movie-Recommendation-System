@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Movie Recommendation System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Smart Movie Picks</h1>
+    </header>
+
+    <section id="hero-section">
+        <h2>Discover Your Next Favorite Movie</h2>
+        <p>Find top recommendations by genre and enjoy a curated movie experience.</p>
+    </section>
+
+    <section id="input-section">
+        <label for="genre-select">Select Genre:</label>
+        <select id="genre-select">
+            <option value="">Select Genre</option>
+            <option value="Action">Action</option>
+            <option value="Adventure">Adventure</option>
+            <option value="Comedy">Comedy</option>
+            <option value="Drama">Drama</option>
+            <option value="Horror">Horror</option>
+            <option value="Romance">Romance</option>
+            <option value="Sci-Fi">Sci-Fi</option>
+            <option value="Thriller">Thriller</option>
+            <option value="Fantasy">Fantasy</option>
+            <option value="Mystery">Mystery</option>
+            <option value="Biography">Biography</option>
+            <option value="Crime">Crime</option>
+            <option value="Family">Family</option>
+            <option value="War">War</option>
+            <option value="Musical">Musical</option>
+        </select>
+        <button id="fetch-movies">Get Recommendations</button>
+    </section>
+
+    <section id="placeholder-movies">
+        <h2>Trending Now</h2>
+        <div class="movie-card">
+            <img src="placeholder1.jpg" alt="Placeholder Movie 1">
+            <h3>Placeholder Movie 1</h3>
+            <p>Year: 2025</p>
+        </div>
+        <div class="movie-card">
+            <img src="placeholder2.jpg" alt="Placeholder Movie 2">
+            <h3>Placeholder Movie 2</h3>
+            <p>Year: 2024</p>
+        </div>
+
+        
+    </section>
+
+    <section id="movie-list" class="hidden">
+        <!-- Movie cards will be dynamically inserted here -->
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Movie Recommendation System. All rights reserved.</p>
+    </footer>
+
+    <div class="animation-area"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
